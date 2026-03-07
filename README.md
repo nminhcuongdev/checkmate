@@ -37,3 +37,10 @@ docker-compose run --rm composer install
 docker-compose run --rm artisan key:generate 
 docker-compose up -d
 docker-compose run --rm mysqlutility checkmate < src/checkmate-ads-2026-only.sql
+```
+
+## Run
+localhost:8000/management/login
+Username: cuongboyhc@gmail.com
+Password: 123456
+localhost:8000/customer/login
